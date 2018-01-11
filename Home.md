@@ -1,6 +1,7 @@
 ![Sky & constellations](./image/sky.gif)
 大数据，浩如烟海，仿佛满天繁星。
-Data Atlas，数据宇宙的星图。连结数据的星辰，揭示背后的玄机。
+
+Data Atlas，数据宇宙的星图。连结星辰，揭示奥秘。
 
 ## Data Atlas是什么？
 1. 一种数据可视化应用的模型
