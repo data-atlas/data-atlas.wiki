@@ -11,7 +11,7 @@ Data Atlas，数据宇宙的星图。连结星辰，揭示奥秘。
 3. 一套多角度展示与分析数据的工具
 
 ## 模型
-不同于一般的数据可视化库(EChart, AntV, Highchart等)，Data Atlas的建模对象并非单个的数据视图，而是将若干视图，控件有机关联得到的数据可视化应用。关注数据的动态性与关联性是Data Atlas的核心价值观。模型采用Reactive Design，以保持对定制化行为足够的开放性。
+不同于一般的数据可视化库(EChart, AntV, Highchart, Vega等)，Data Atlas的建模对象并非单个的数据视图，而是将若干视图，控件有机关联得到的数据可视化应用。关注数据的动态性与关联性是Data Atlas的核心价值观。模型采用Reactive Design，以保持对定制化行为足够的开放性。
 
 ### 核心概念
 #### 分镜(Story Board)
