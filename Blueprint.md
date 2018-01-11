@@ -3,7 +3,7 @@
 
 Data Atlas，数据宇宙的星图。连结星辰，揭示奥秘。
 
-P.S.星图中间偏右3/4处的亮星就是Vega（织女星），数据可视化模型[Vega](https://vega.github.io/vega/)得名于此。
+> 星图中间偏右3/4处的亮星就是Vega（织女星），数据可视化模型[Vega](https://vega.github.io/vega/)得名于此。
 
 ## Data Atlas是什么？
 1. 一种数据可视化应用的模型
